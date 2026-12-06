@@ -29,7 +29,7 @@ body {
     text-shadow: 1px 2px 3px black;
 }
 
-h1,h2 {
+h1,h2,p {
     text-align: center;
 }
 
@@ -64,4 +64,28 @@ p {
     color: #e6c15a;
     margin: 10px 0 0;
     font-weight: bold;
+}
+
+.Video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}
+
+.Fuente {
+    color: rgb(3, 75, 33);
+    -webkit-text-stroke: 1px rgb(3, 66, 45);
+    text-shadow: 2px 2px 4px rgb(0, 0, 0);
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #e6c15a;
+    text-shadow: 0 0 8px #e6c15a;
 }
