@@ -21,6 +21,7 @@ body {
     color: rgb(109, 12, 199) ;
     -webkit-text-stroke: 1px rgb(43, 9, 41);
     text-shadow: 2px 2px 4px black;
+    font-size: 32px;
 }
 
 .Negrita {
@@ -38,14 +39,14 @@ p {
     margin-right: 50px;
 }
 
-.tabla-mascaras {
+.TablaMask {
     width: 90%;
     margin: 30px auto;
     border-spacing: 15px;
     text-align: center;
 }
 
-.tabla-mascaras td {
+.TablaMask td {
     width: 25%;
     padding: 15px;
     background-color: rgba(20, 10, 35, 0.85);
@@ -54,7 +55,7 @@ p {
     box-shadow: 0 0 10px black;
 }
 
-.tabla-mascaras img {
+.TablaMask img {
     width: 100px;
     height: 100px;
     object-fit: contain;
@@ -88,4 +89,8 @@ a {
 a:hover {
     color: #e6c15a;
     text-shadow: 0 0 8px #e6c15a;
+}
+
+.Grande {
+    font-size: 24px;
 }

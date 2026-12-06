@@ -1,0 +1,122 @@
+
+
+body {
+    background-image:
+        linear-gradient(
+            rgba(10, 5, 20, 0.70),
+            rgba(10, 5, 20, 0.75)
+        ),
+        url(../imagenes/Fondo\ Principal.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+.Titulos, h2 {
+    color: rgb(109, 12, 199) ;
+    -webkit-text-stroke: 1px rgb(43, 9, 41);
+    text-shadow: 2px 2px 4px black;
+    font-size: 40px;
+    text-align: center;
+}
+
+.Negrita {
+    color: rgb(238, 238, 2);
+    -webkit-text-stroke: 1px rgb(43, 9, 41);
+    text-shadow: 1px 2px 3px black;
+}
+
+.Grande {
+    font-size: 24px;
+    
+}
+
+.SuperiorIzquierda {
+    margin: 30px;
+    text-align: justify;
+}
+
+.SuperiorIzquierda img {
+    width: 180px;
+    height: auto;
+
+    float: left;
+    margin-right: 25px;
+    margin-bottom: 15px;
+
+    /* Recuadro */
+    border: 3px solid #e6c15a;
+    border-radius: 12px;
+    padding: 8px;
+    background-color: rgba(20, 10, 35, 0.9);
+    box-shadow: 0 0 12px black;
+}
+
+.ImgCentro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+}
+
+.ImgCentro img {
+    width: 700px;
+    height: auto;
+
+    border: 2px solid #e6c15a;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+.TexCenter{
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: justify;
+    font-size: 24px;
+}
+
+.GrandeCenter {
+    text-align: center;
+    font-size: 24px;
+}
+
+.CentroPuntuación {
+    text-align: center;
+}
+
+.CentroPuntuación ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 20px;
+    margin: 0 auto;
+    font-size: 24px;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 40px;
+    gap: 40px;
+}
+
+.imagenes img {
+    width: 40%;
+    height: 250px;
+    object-fit: cover;
+
+    /* Marco dorado */
+    border: 2px solid #d6bd72;
+    border-radius: 10px;
+
+    /* Sombra */
+    box-shadow: 0 0 8px rgba(214, 189, 114, 0.35);
+}
