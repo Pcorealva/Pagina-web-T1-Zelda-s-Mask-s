@@ -120,3 +120,34 @@ body {
     /* Sombra */
     box-shadow: 0 0 8px rgba(214, 189, 114, 0.35);
 }
+
+.navegacion {
+    width: 80%;
+    margin: 60px auto 30px;
+    padding-top: 20px;
+    border-top: 2px solid #8b7355;
+    text-align: center;
+}
+
+.navegacion a {
+    color: #d6bd91;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.navegacion a:hover {
+    color: #ffffff;
+}
+
+.inicio {
+    display: inline-block;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.mascaras {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
